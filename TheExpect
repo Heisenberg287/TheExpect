@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "CraftMC website"
+git remote add origin https://github.com/Heisenberg287/craftmc-website.git
+git push -u origin main
